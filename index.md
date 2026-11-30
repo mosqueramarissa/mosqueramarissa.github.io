@@ -5,7 +5,7 @@ Crear una frase que me logré vender, pues soy mi propio proxeneta, si no me log
 ## Proyectos Destacados
 
 *   **[Quantum Little Guide](/quantum_little_guide/)**
-    Bitácora de investigación sobre computación cuántica. Abarca desde el formalismo matemático de los espacios de Hilbert hasta la corrección de errores (formalismo estabilizador, códigos CSS y embeddings en hardware de códigos qLDPC).
+    Bitácora de investigación sobre computación cuántica. Abarca desde el formalismo matemático de los espacios de Hilbert hasta la corrección de errores.
 
 
 
